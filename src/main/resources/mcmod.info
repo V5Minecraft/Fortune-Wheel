@@ -1,0 +1,15 @@
+[
+{
+  "modid": "fortuneswheel",
+  "name": "Fortune's Wheel",
+  "description": "",
+  "version": "1.0.0",
+  "mcversion": "1.12.2",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Time_Conqueror"],
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

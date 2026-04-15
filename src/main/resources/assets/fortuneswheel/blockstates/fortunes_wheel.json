@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "normal": { "model": "fortuneswheel:air" },
+    "facing=north": { "model": "fortuneswheel:air" },
+    "facing=east": { "model": "fortuneswheel:air" },
+    "facing=west": { "model": "fortuneswheel:air" },
+    "facing=south": { "model": "fortuneswheel:air" },
+    "inventory": { "model": "fortuneswheel:fortunes_wheel" }
+  }
+}
